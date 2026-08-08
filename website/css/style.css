@@ -1,0 +1,985 @@
+/* PFG CSS */
+
+/* Reset */
+
+*{
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+/* Colour Var */
+
+:root{
+
+    --main-color: #7C3AED;
+
+    --secondary-color: #00E5FF;
+
+    --background-color: #121212;
+
+    --surface-color: #1F1F1F;
+
+    --header-color: #1B1B1B;
+
+    --text-color: #FFFFFF;
+
+    --text-secondary: #CCCCCC;
+
+    --danger-color: #DC2626;
+
+    --danger-hover: #EF4444;
+
+    --shadow: rgba(0,0,0,.35);
+
+    --hover-shadow: rgba(0,229,255,.25);
+
+}
+/* Body */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Links */
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Imag */
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+/* Lists */
+
+ul{
+    list-style: none;
+}
+
+/* Header */
+
+header{
+
+    display: flex;
+
+    justify-content: space-between;
+    
+    align-items: center;
+
+    padding: 20px 8%;
+
+    background: var(--header-color);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,.4);
+
+}
+
+/* Logo */
+
+.logo h1{
+
+    color: var(--main-color);
+
+    font-size: 2rem;
+
+}
+
+/* Navi */
+
+nav ul{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+}
+
+nav a{
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: .3s;
+
+}
+
+nav a:hover{
+
+    color: var(--secondary-color);
+
+}
+
+/* Cart Bad */
+
+#cart-count{
+
+    background: var(--main-color);
+
+    color: white;
+
+    border-radius: 50%;
+
+    padding: 3px 8px;
+
+    font-size: 12px;
+
+    margin-left: 5px;
+
+}
+
+/* Hero Sec */
+
+.hero{
+
+    height: 80vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+
+    background: 
+
+    linear-gradient(
+    rgba(0,0,0,.6),
+    rgba(0,0,0,.6)
+    ),
+
+    url("../media/images/banner.webp");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+.hero-content{
+
+    max-width: 700px;
+
+}
+
+.hero h2{
+
+    font-size: 3rem;
+
+    margin-bottom: 20px;
+
+}
+
+.hero p{
+
+    font-size: 1.2rem;
+
+    margin-bottom: 30px;
+
+}
+
+/* Buttons */
+
+.btn,
+button{
+
+    background: var(--main-color);
+
+    color: white;
+
+    padding: 12px 24px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: .3s;
+
+}
+
+.btn:hover,
+button:hover{
+
+    background: var(--secondary-color);
+
+    transform: translateY(-3px);
+
+}
+
+/* Featured Products */
+
+.featured{
+
+    width: 90%;
+
+    margin: 60px auto;
+
+}
+
+.featured h2{
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+    font-size: 2.2rem;
+
+}
+
+
+/* Prods */
+
+.products{
+
+    width: 90%;
+
+    margin: 60px auto;
+
+}
+
+/* Prod Grid */
+
+.product-grid{
+
+    display: grid;
+
+    grid-template-columns: 
+    repeat(auto-fit,minmax(260px,1fr));
+
+    gap: 30px;
+
+}
+
+/* Prod Card */
+
+.product-card{
+
+    background: var(--surface-color);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding: 20px;
+
+    box-shadow: 0 5px 15px var(--shadow);
+
+    transition: 0.3s;
+
+}
+
+.product-card:hover{
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px var(--hover-shadow);
+
+}
+
+/* Prod Imag */
+
+.product-card img{
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+
+}
+
+.product-card:hover img{
+
+    transform: scale(1.05);
+
+}
+
+/* Prod Name */
+
+.product-card h3{
+
+    margin: 18px 0 10px;
+
+    font-size: 1.3rem;
+
+}
+
+/* Cate */
+
+.category{
+
+    color: #bdbdbd;
+
+    font-size: 15px;
+
+    margin-bottom: 10px;
+
+}
+
+/* Price */
+
+.price{
+
+    color: var(--secondary-color);
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-bottom: 18px;
+
+}
+
+/* Page Titles */
+
+.page-title{
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+}
+
+.page-title h2{
+
+    font-size: 2.5rem;
+
+    margin-bottom: 15px;
+
+}
+
+.page-title p{
+
+    color: var(--text-secondary);
+
+    max-width: 700px;
+
+    margin: auto;
+
+}
+
+/* Footer */
+
+footer{
+
+    margin-top: 60px;
+
+    background: var(--header-color);
+
+    text-align: center;
+
+    padding: 25px;
+
+    border-top: 2px solid var(--main-color);
+
+}
+
+footer p{
+
+    color: #dddddd;
+
+    font-size: 15px;
+
+}
+
+/* Gen Contai */
+
+main{
+
+    min-height: 70vh;
+
+}
+
+section{
+
+    padding: 10px;
+
+}
+
+
+/* Shop Cart */
+
+#cart-items{
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 40px auto;
+
+}
+
+/* Cart Item */
+
+.cart-item{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    background: var(--surface-color);
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px var(--shadow);
+
+    transition: 0.3s;
+
+}
+
+.cart-item:hover{
+
+    transform: translateY(-5px);
+
+}
+
+/* Prod Imag */
+
+.cart-item img{
+
+    width: 160px;
+
+    height: 140px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+}
+
+/* Prod Info */
+
+.cart-details{
+
+    flex: 1;
+
+}
+
+.cart-details h3{
+
+    margin-bottom: 10px;
+
+    font-size: 1.4rem;
+
+}
+
+.cart-details p{
+
+    margin-bottom: 10px;
+
+}
+
+/* Quant Contl */
+
+.quantity-controls{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 15px 0;
+
+}
+
+.quantity-controls button{
+
+    width: 40px;
+
+    height: 40px;
+
+    padding: 0;
+
+    border-radius: 50%;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+}
+
+.quantity-controls span{
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+}
+
+/* Remove Btn */
+
+.remove{
+
+    background: var(--danger-color);
+
+}
+
+.remove:hover{
+
+    background: var(--danger-hover);
+
+}
+
+/* Cart Sum*/
+
+.cart-summary{
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 40px auto;
+
+    background: var(--surface-color);
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    text-align: right;
+
+    box-shadow: 0 5px 15px var(--shadow);
+
+}
+
+.cart-summary h2{
+
+    font-size: 2rem;
+
+}
+
+#cart-total{
+
+    color: var(--secondary-color);
+
+}
+
+/* Empty Cart */
+
+.empty-cart{
+
+    text-align: center;
+
+    background: var(--surface-color);
+
+    padding: 60px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px var(--shadow);
+
+}
+
+.empty-cart h3{
+
+    font-size: 2rem;
+
+    margin-bottom: 15px;
+
+}
+
+.empty-cart p{
+
+    color: var(--text-secondary);
+
+}
+
+
+/* About Page */
+
+.about-content{
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 40px auto;
+
+    background: var(--surface-color);
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px var(--shadow);
+
+}
+
+.about-content h2{
+
+    color: var(--secondary-color);
+
+    margin: 25px 0 15px;
+
+}
+
+.about-content p{
+
+    margin-bottom: 20px;
+
+    color: #dddddd;
+
+}
+
+.about-content ul{
+
+    margin-left: 25px;
+
+    list-style: disc;
+
+}
+
+.about-content li{
+
+    margin-bottom: 10px;
+
+}
+
+/* Contact Page */
+
+.contact-container{
+
+    width: 90%;
+
+    max-width: 700px;
+
+    margin: 40px auto;
+
+    background: var(--surface-color);
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px var(--shadow);
+
+}
+
+#contact-form{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+#contact-form label{
+
+    font-weight: bold;
+
+}
+
+#contact-form input,
+#contact-form textarea{
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2a2a2a;
+
+    color: white;
+
+    font-size: 16px;
+
+    transition: .3s;
+
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus{
+
+    outline: none;
+
+    border: 3px solid var(--secondary-color);
+
+}
+
+#form-message{
+
+    text-align: center;
+
+    margin-top: 10px;
+
+    font-weight: bold;
+
+}
+
+/* Prod Dets */
+
+.product-details{
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 50px auto;
+
+    background: var(--surface-color);
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    gap: 40px;
+
+    align-items: center;
+
+    box-shadow: 0 5px 15px var(--shadow);
+
+}
+
+.product-details img{
+
+    width: 400px;
+
+    max-width: 100%;
+
+    border-radius: 12px;
+
+    transition: .3s;
+
+}
+
+.product-details img:hover{
+
+    transform: scale(1.03);
+
+}
+
+.product-info{
+
+    flex: 1;
+
+}
+
+.product-info h2{
+
+    font-size: 2.4rem;
+
+    margin-bottom: 20px;
+
+}
+
+.product-info p{
+
+    margin-bottom: 15px;
+
+}
+
+.product-info .price{
+
+    font-size: 28px;
+
+    color: var(--secondary-color);
+
+    font-weight: bold;
+
+}
+
+
+/* Res Design */
+
+/* Tablets */
+
+@media (max-width:  992px){
+
+    header{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .hero{
+        height: 70vh;
+    }
+
+    .hero h2{
+        font-size: 2.5rem;
+    }
+
+    .product-details{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-item{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-summary{
+        text-align: center;
+    }
+
+}
+
+/* Mob phn */
+
+@media (max-width:  768px){
+
+    header{
+        padding: 20px;
+    }
+
+    .logo h1{
+        font-size: 1.8rem;
+    }
+
+    nav ul{
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .hero{
+        height: 60vh;
+    }
+
+    .hero h2{
+        font-size: 2rem;
+    }
+
+    .hero p{
+        font-size: 1rem;
+    }
+
+    .featured,
+    .products,
+    .about-content,
+    .contact-container,
+    .product-details,
+    #cart-items,
+    .cart-summary{
+        width: 95%;
+    }
+
+    .product-card img{
+        height: 200px;
+    }
+
+    .cart-item img{
+        width: 100%;
+        height: 220px;
+    }
+
+    .quantity-controls{
+        justify-content: center;
+    }
+
+    .page-title h2{
+        font-size: 2rem;
+    }
+
+    .product-info h2{
+        font-size: 2rem;
+    }
+
+}
+
+/* Smol Phn */
+
+@media (max-width:  480px){
+
+    .hero h2{
+        font-size: 1.7rem;
+    }
+
+    .btn,
+    button{
+        width: 100%;
+    }
+
+    .product-card{
+        padding: 15px;
+    }
+
+    .contact-container,
+    .about-content,
+    .product-details{
+        padding: 25px;
+    }
+
+}
+
+/* Utility Styles */
+
+html{
+    scroll-behavior: smooth;
+}
+
+::selection{
+    background: var(--main-color);
+    color: var(--text-color);
+}
+
+button:active{
+    transform: scale(0.98);
+}
+
+input::placeholder,
+textarea::placeholder{
+    color: #bfbfbf;
+}
+
+input,
+textarea,
+button{
+    font-family: inherit;
+}
+
+body{
+    overflow-x: hidden;
+}
